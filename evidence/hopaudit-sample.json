@@ -1,0 +1,75 @@
+{
+  "first": {
+    "url": "https://new-example.com/",
+    "status": 200,
+    "signals": {
+      "title": "Example Studio — Creative Websites & Digital Services",
+      "titleLength": 53,
+      "description": "",
+      "descriptionLength": 0,
+      "canonical": "https://old-example.com/",
+      "robots": "noindex, follow",
+      "noindex": true,
+      "h1": [],
+      "lang": "en",
+      "hreflang": [],
+      "ogTitle": "Example Studio",
+      "ogDescription": "",
+      "iconCount": 0,
+      "jsonLdBlocks": 0,
+      "xRobotsTag": ""
+    },
+    "issues": [
+      {
+        "code": "noindex",
+        "severity": "error",
+        "title": "Noindex directive detected",
+        "detail": "The destination page declares noindex.",
+        "fix": "Remove noindex if this page should be eligible for search indexing."
+      },
+      {
+        "code": "missing_description",
+        "severity": "warning",
+        "title": "Missing meta description",
+        "detail": "No meta description was found in the HTML.",
+        "fix": "Write a unique and accurate description for this page."
+      },
+      {
+        "code": "missing_h1",
+        "severity": "warning",
+        "title": "Missing main heading",
+        "detail": "No H1 element was found.",
+        "fix": "Add a descriptive main heading."
+      },
+      {
+        "code": "different_canonical",
+        "severity": "notice",
+        "title": "Canonical points elsewhere",
+        "detail": "Declared canonical: https://old-example.com/",
+        "fix": "Confirm that the canonical points to the intended preferred URL."
+      }
+    ],
+    "score": 66,
+    "indexingSignal": "Noindex detected",
+    "note": "This report checks on-page signals. It cannot verify Google indexing, robots.txt access, or rankings.",
+    "requestedUrl": "http://new-example.com/",
+    "redirects": [
+      {
+        "url": "http://new-example.com/",
+        "status": 301,
+        "to": "https://www.new-example.com/",
+        "milliseconds": 47
+      },
+      {
+        "url": "https://www.new-example.com/",
+        "status": 302,
+        "to": "https://new-example.com/",
+        "milliseconds": 35
+      }
+    ],
+    "redirectCount": 2,
+    "elapsedMs": 251,
+    "auditedAt": "2026-11-23T16:00:00Z"
+  },
+  "demo": true
+}

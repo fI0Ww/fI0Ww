@@ -14,6 +14,14 @@ I build web applications, API integrations and AI-powered workflows, with a focu
 | **HopAudit Studio** | Redirect, SEO and site-migration quality assurance tooling. |
 | **OpsDesk · Relay · Signal** | Prototypes for operational workflows, customer support and data-driven decision support. |
 
+### Public engineering evidence
+
+[**Explore project demonstrations, sample output, and reproducible checks →**](evidence/README.md)
+
+- HopAudit: illustrative JSON audit report and offline Python consistency checker (9/9 checks passed).
+- OpsDesk, Relay and Signal: public workflow walkthroughs with explicitly fictional data.
+- Agent Sprite Forge: real frame-assembly experiment and published visual results.
+
 ### Engineering focus
 
 - Web applications and APIs
